@@ -37,3 +37,4 @@ RUN \
   cd c3d-keras; \
   bash download_test_video.sh; \
   python test_model.py
+USER 10001
